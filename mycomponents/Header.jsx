@@ -142,7 +142,7 @@ const Header = () => {
                 Home
               </Link>
               <Link 
-                href="/voting" 
+                href="/votenow" 
                 className="font-medium px-2 py-1 transition-colors duration-200"
                 style={{ color: 'hsl(222.2, 84%, 4.9%)' }}
                 onMouseEnter={(e) => e.target.style.color = 'hsl(45, 95%, 58%)'}
@@ -152,7 +152,7 @@ const Header = () => {
                 Vote Now
               </Link>
               <Link 
-                href="/nominees" 
+                href="/" 
                 className="font-medium px-2 py-1 transition-colors duration-200"
                 style={{ color: 'hsl(222.2, 84%, 4.9%)' }}
                 onMouseEnter={(e) => e.target.style.color = 'hsl(45, 95%, 58%)'}
